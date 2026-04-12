@@ -33,17 +33,17 @@ I am preparing to apply for **Ph.D. programs for Fall 2028**.
 
 ## Education
 
-- **M.S. in Computational Science and Engineering** 
-  [Georgia Institute of Technology](https://www.gatech.edu/)
+- **M.S. in Computational Science and Engineering**  
+  [Georgia Institute of Technology](https://www.gatech.edu/)  
   *Aug 2026 – Present*
 
 - **B.S. in Applied Mathematics and Statistics**  
-  [Stony Brook University](https://www.stonybrook.edu/)
-  *Aug 2024 – May 2026*  
+  [Stony Brook University](https://www.stonybrook.edu/)  
+  *Aug 2024 – May 2026*
 
-- **B.S. in Applied Statistics**
-  [Anhui University](https://www.ahu.edu.cn/)
-  *Sep 2022 – July 2024*  
+- **B.S. in Applied Statistics**  
+  [Anhui University](https://www.ahu.edu.cn/)  
+  *Sep 2022 – Jul 2024*
 
 
 ---
