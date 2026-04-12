@@ -7,50 +7,47 @@ redirect_from:
   - /about.html
 ---
 
-I am a recent graduate in **Applied Mathematics and Statistics** from
-[Stony Brook University](https://www.stonybrook.edu/commcms/ams/),
-and I will be joining **Georgia Institute of Technology** as an
-**M.S. student in Computer Science (Computational Science and Engineering)**
-starting **Fall 2026**.
+I am an M.S. student in **Computer Science (Computational Science and Engineering)**
+at [**Georgia Institute of Technology**](https://www.gatech.edu/),
+previously I received my B.S. in **Applied Mathematics and Statistics**
+from [**Stony Brook University**](https://www.stonybrook.edu/commcms/ams/).
 I am very fortunate to have been advised by
 [Professor Yi Liu](https://jacoblau0513.github.io/) at Stony Brook.
 
----
+My research interests lie in **Deep Generative Models** and **AI for Science (AI4Science)**,
 
-## Research Interests
+I am preparing to apply for **Ph.D. programs for Fall 2028**.
 
-My primary research interest lies in **generative models and AI4Science**—the theory,
-architecture, and training dynamics that enable machines to synthesize,
-reason over, and explore complex structured spaces.
-
-Looking forward, I am excited about the intersection of generative models
-and scientific discovery more broadly: not just molecular optimization,
-but any domain where the design space is high-dimensional, structured,
-and physically constrained. I believe **diffusion and flow-based models**,
-combined with domain-informed architectures, will be a core engine of
-next-generation scientific simulators and inverse-design tools.
-
-I am preparing to apply for **Ph.D. programs for Fall 2028**,
-aiming to pursue research in machine learning—specifically generative
-modeling and its foundations—with applications to molecular design,
-materials science, and automated scientific reasoning.
-
----
-
-## Education
-
-- **M.S. in Computer Science** (Computational Science and Engineering)
-  Georgia Institute of Technology · *Aug 2026 – Present*
-
-- **B.S. in Applied Mathematics and Statistics**
-  Stony Brook University · *Aug 2024 – May 2026* (transfer student)
-  GPA: 3.96 / 4.00
 
 ---
 
 ## News
 
-- **[Aug 2026]** Starting M.S. in CS (CSE) at **Georgia Institute of Technology** 🎓
+- **[Aug 2026]** Starting M.S. in CSE at **Georgia Institute of Technology** 🎓
 - **[May 2026]** Graduated from **Stony Brook University** with B.S. in Applied Mathematics & Statistics
 - **[Apr 2025]** Paper accepted to **ACL 2025 Findings**: *RL-Guider: Leveraging Historical Decisions and Feedback for Drug Editing with Large Language Models* 🎉
+- **[Oct 2024]** Joined **Stony Brook AIRS LAB** 
 - **[Aug 2024]** Joined **Stony Brook University** as a transfer student
+
+---
+
+## Education
+
+- **M.S. in Computational Science and Engineering** 
+  [Georgia Institute of Technology](https://www.gatech.edu/) · *Aug 2026 – Present*
+
+- **B.S. in Applied Mathematics and Statistics**  
+  [Stony Brook University](https://www.stonybrook.edu/) · *Aug 2024 – May 2026*  
+
+- **B.S. in Applied Statistics**
+  [Anhui University](https://www.ahu.edu.cn/) · *Sep 2022 – July 2024*  
+
+
+---
+
+## Publications
+
+**RL-Guider: Leveraging Historical Decisions and Feedback for Drug Editing with Large Language Models**  
+Xufeng Liu, Yixuan Ding, Jingxiang Qu, **Yichi Zhang**, Wenhan Gao, Yi Liu  
+*Findings of ACL 2025*, Vienna, Austria.  
+[[Paper]](https://aclanthology.org/2025.findings-acl.680/) [[Code]](https://github.com/xufliu/RL-Guider)
