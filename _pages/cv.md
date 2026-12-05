@@ -7,68 +7,74 @@ redirect_from:
   - /resume
 ---
 
-{% include base_path %}
+## Education
 
-Education
-======
-* M.S. in Computational Science and Engineering, **Georgia Institute of Technology**, **08/2026–Present**
+**Georgia Institute of Technology** · Atlanta, GA<br>
+M.S. in Computational Science and Engineering · Aug 2026 – May 2028 (expected)
 
-* B.S. in Applied Mathematics & Statistics, **Stony Brook University (SBU)**, College of Engineering and Applied Sciences, **08/2024–05/2026**<br>
-  GPA: **3.96/4.00**
+**Stony Brook University** · Stony Brook, NY<br>
+B.S. in Applied Mathematics and Statistics · Aug 2024 – May 2026<br>
+GPA: 3.95/4.00 · Summa Cum Laude
 
-* Applied Statistics, **Anhui University**, Stony Brook Institute at Anhui University, **09/2022–06/2024**<br>
-  WGPA: **3.77/5.00** (87.89/100) • Honor: **Academic Excellence Scholarship (Top 10%, 2023)**
+**Anhui University** · Hefei, China<br>
+B.S. in Applied Statistics · Sep 2022 – Jun 2024<br>
+Weighted GPA: 4.03/5.00
 
-Work experience
-======
-* **AI Agent Intern**, Efficiency Innovation Department  
-  * UU-Paotui (Zhengzhou Shidaidao Information Technology Co., Ltd.), **Zhengzhou, China** — **06/2025–08/2025**
-  * Duties include: Built automation workflows on **Coze** integrating **LLMs (GPT-4o, Gemini, Sora)**; developed **text-to-PPT** system with layout optimization; implemented **auto-theme video generation** via **Doc2Video/Sora**; improved backend stability and integration pipelines.
+## Research Experience
 
-* **BCG Data Science Job Simulation**  
-  * Forage (Online), **09/2024**
-  * Duties included: Customer churn analysis using **Pandas/NumPy**; visualization with **Matplotlib**; trained **Random Forest** reaching **85% accuracy**; delivered an executive summary.
+### Machine Learning Research Intern
 
-* **Business Analytics Intern**  
-  * New Development **KAILIN** Ltd., **Zhengzhou, China** — **07/2024–08/2024**
-  * Duties included: Competitor pricing research; **regression & elasticity analysis** with **92% predictive accuracy**; automated data cleaning in **Pandas** (↑ efficiency **40%**); pricing correlation visualization (line/bar/heatmap) and strategic mind maps.
+**Academy of Mathematics and Systems Science, Chinese Academy of Sciences** · Jun – Aug 2025<br>
+Advisor: Prof. Qingpei Hu
 
-Research Experience
-======
-* **Improved Molecule Generation Using LLMs in Genetic Algorithms**  
-  * Collaborative Research Project; Advisor: **Assistant Prof. Yi Liu (SBU)** — **01/2025–05/2025**  
-  * Highlights: Ran **MolLEO** with **Gemini 1.5 Pro**/**ChemDFM** across 12 optimization tasks; evaluated **Top-10 AUC** vs. **GPT-4o**/**Graph-GA**; validated molecules via **RDKit**.  
-    **Finding:** LLM-enhanced GA outperformed heuristic baselines in **9/12** tasks; Gemini 1.5 Pro showed broad-task strength; ChemDFM excelled on niche objectives.
+- Built a shared NumPy and PyTorch framework to benchmark four robust regression algorithms: TORRENT, TRIP, BRHT, and CRR.
+- Developed adaptive trimming to estimate the corruption ratio during training. The improved CRR variant converged in 6 iterations versus 9 for the original method under 40–50% adversarial corruption.
 
-* **RL-Guider: Leveraging Historical Decisions and Feedback for Drug Editing with LLMs**  
-  * AI Research for Science Lab; Advisor: **Assistant Prof. Yi Liu (SBU)** — **12/2024–01/2025**  
-  * Highlights: Implemented **RL agent** that interacts with LLMs to guide drug editing; **NumPy/Pandas** preprocessing, **RDKit** visualization; interpolation-based analysis.  
-    **Result:** Reached **SOTA** on **12/16** tasks with LLAMA and **10/16** with Deepseek.
+### Undergraduate Research Assistant
 
-* **Robust Regression under Adversarial Corruptions**  
-  * Institute of Mathematics and Systems Science, **Chinese Academy of Sciences**; Advisor: **Prof. Qingpei Hu** — **06/2025–08/2025**  
-  * Highlights: Improved **CRR** via **quantile-based thresholding** with linear/exponential decay; implemented **TRIP/TORRENT/CRR** in **NumPy/PyTorch** (GPU); synthetic studies across contamination ratios; convergence/error plots; linked gains to **SSC/SSS** conditions.
+**AI Research for Science Lab, Stony Brook University** · Oct 2024 – May 2025<br>
+Advisor: Prof. Yi Liu
 
-* **Homogenization Theory for a Class of First-Order Equations**  
-  * College Student Innovation & Entrepreneurship Training Program; Advisor: **Prof. Weisheng Niu (Anhui University)** — **12/2023–04/2024**  
-  * Highlights: Reconstructed periodic homogenization models; applied **asymptotic expansion**, **energy estimates**, **corrector construction**; derived homogenized limits and convergence rate estimates; produced a rigorous **LaTeX** manuscript.
+- **RL-Guider:** Reproduced baselines across 16 evaluation tasks and contributed data preprocessing, visualization, and performance-curve analysis to the Findings of ACL 2025 paper.
+- **MolLEO:** Extended the evaluation to Gemini 1.5 Pro and ChemDFM across 12 molecular optimization benchmarks. The LLM-guided approach outperformed Graph-GA on 9 of 12 tasks by Top-10 AUC.
 
-Skills
-======
-* **Programming/Tools:** Python (**PyTorch**, **NumPy**, **Pandas**, **HuggingFace**, **RDKit**), Java, MATLAB, R, **LaTeX**, Markdown  
-* **ML/DS:** Diffusion (**DDPM**), Transformers/**LLaMA2**, RL-for-editing, Random Forests, evaluation (AUC/perplexity), visualization (**Matplotlib**)  
-* **Data/Automation:** Prompt engineering, API orchestration (Doc2Video/Sora), Coze workflows, GPU acceleration, experimental design & ablation
+## Engineering Experience
 
-Publications
-======
+### AI Agent Intern (Part-time)
+
+**Spacetime Tunnel Information Technology Co., Ltd.** · Jun – Aug 2025
+
+- Shipped multi-stage LLM workflows that turn product requirements into internal reports and marketing decks.
+- Built a pipeline for themed video production using LLM-based content filtering and synthesis with image and video generation APIs.
+
+## Selected Projects
+
+### Large-Scale Ads Ranking · TAAC 2026
+
+*Mar – May 2026*
+
+- Designed a hybrid Transformer with gated cross-attention and target-aware sequence aggregation for CTR and pCVR ranking. Architecture and feature iterations raised validation AUC from 0.8146 to above 0.823.
+- Set up BF16 training for a 368M-parameter model, using Adagrad for sparse embeddings and AdamW for dense layers.
+
+### Generative Modeling Framework
+
+*Sep – Oct 2025*
+
+- Implemented DDPM, DDIM, Flow Matching, and Rectified Flow in PyTorch with shared training, sampling, and evaluation interfaces.
+- Ran controlled experiments on CIFAR-10 to compare sample fidelity, training stability, and sampling behavior. [Code](https://github.com/YichiXiaoju/Generative_Model_CIFAR-10)
+
+## Publications
 
 {% include publication-list.html %}
 
-Service and leadership
-======
-* **Community Service Volunteer**, Stony Brook Institute at Anhui University — **10/2023–06/2024**  
-  Assisted with public service activities; delivered academic-interest lectures for children.
+## Technical Skills
 
-* **Vice Monitor**, 2022 Applied Statistics Class 2, Anhui University — **09/2022–06/2024**
+- **Languages:** Python, Java, R, MATLAB
+- **Machine learning:** PyTorch, Transformers, LLMs, recommender systems, reinforcement learning, diffusion models, flow matching
+- **Scientific computing:** NumPy, Pandas, SciPy, scikit-learn, RDKit
+- **Tools and infrastructure:** Git, GitHub Actions, Linux, CUDA, Conda, pytest, BF16 mixed-precision training
 
-* **Honors/Awards:** **Honorable Mention**, Interdisciplinary Contest in Modeling (**ICM 2024**) — Problem F: Reducing Illegal Wildlife Trade (AHP+TOPSIS, PCA, regression, sensitivity analysis)
+## Selected Honors
+
+- Full Merit Scholarship, Stony Brook University, 2024
+- Honorable Mention, Interdisciplinary Contest in Modeling (ICM), 2024
