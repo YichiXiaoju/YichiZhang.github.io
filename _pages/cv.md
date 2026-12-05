@@ -11,10 +11,12 @@ redirect_from:
 
 Education
 ======
-* B.S. in Applied Mathematics & Statistics, **Stony Brook University (SBU)**, College of Engineering and Applied Sciences, **08/2024–Present**  
+* M.S. in Computational Science and Engineering, **Georgia Institute of Technology**, **08/2026–Present**
+
+* B.S. in Applied Mathematics & Statistics, **Stony Brook University (SBU)**, College of Engineering and Applied Sciences, **08/2024–05/2026**<br>
   GPA: **3.96/4.00**
 
-* B.S. in Applied Statistics (Expected **May 2026**), **Anhui University**, Stony Brook Institute at Anhui University, **09/2022–06/2024**  
+* Applied Statistics, **Anhui University**, Stony Brook Institute at Anhui University, **09/2022–06/2024**<br>
   WGPA: **3.77/5.00** (87.89/100) • Honor: **Academic Excellence Scholarship (Top 10%, 2023)**
 
 Work experience
@@ -60,7 +62,7 @@ Skills
 Publications
 ======
 
-* X. Liu, Y. Ding, J. Qu, **Y. Zhang**, W. Gao, Y. Liu (2025). *RL-Guider: Leveraging Historical Decisions and Feedback for Drug Editing with Large Language Models.* ACL 2025 (Accepted).
+{% include publication-list.html %}
 
 Service and leadership
 ======

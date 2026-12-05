@@ -1,56 +1,40 @@
 ---
+layout: home
 permalink: /
-title: ""
-author_profile: true
+author_profile: false
+excerpt: "Yichi Zhang, M.S. student at Georgia Tech. Interested in deep generative models and representation learning."
 redirect_from:
   - /about/
   - /about.html
 ---
 
-I am an M.S. student in **Computer Science (Computational Science and Engineering)**
-at [**Georgia Institute of Technology**](https://www.gatech.edu/),
-previously I received my B.S. in **Applied Mathematics and Statistics**
-from [**Stony Brook University**](https://www.stonybrook.edu/commcms/ams/).
-I am very fortunate to have been advised by
-[Professor Yi Liu](https://jacoblau0513.github.io/) at Stony Brook.
+# Yichi Zhang
 
-My research interests lie in **Deep Generative Models** and **AI for Science (AI4Science)**,
+I’m an M.S. student in Computational Science and Engineering at Georgia Tech. My research interests are **deep generative models** and **representation learning**, with a particular interest in diffusion language models.
 
-I am preparing to apply for **Ph.D. programs for Fall 2028**.
+<p class="home-links">
+  <a href="{{ '/cv/' | relative_url }}">CV</a>
+  <a href="https://github.com/{{ site.author.github }}">GitHub</a>
+  <a href="https://www.linkedin.com/in/{{ site.author.linkedin }}/">LinkedIn</a>
+  <a href="mailto:{{ site.author.email }}">Email</a>
+</p>
 
+## Selected Projects
 
----
+### GRPO Ablations
 
-## News
+In a team course project, I studied how reward standardization and loss normalization affect answer accuracy and response length when training OLMo 2 1B with GRPO on GSM8K. [Code](https://github.com/YichiXiaoju/cs8803-grpo-ablation) · [Results](https://github.com/YichiXiaoju/cs8803-grpo-ablation/tree/main/studies/ice_1b_ablation)
 
-- **[Aug 2026]** Starting M.S. in CSE at **Georgia Institute of Technology** 🎓
-- **[May 2026]** Graduated from **Stony Brook University** with B.S. in Applied Mathematics & Statistics
-- **[Apr 2025]** Paper accepted to **ACL 2025 Findings**: *RL-Guider: Leveraging Historical Decisions and Feedback for Drug Editing with Large Language Models* 🎉
-- **[Oct 2024]** Joined **Stony Brook AIRS LAB** 
-- **[Aug 2024]** Joined **Stony Brook University** as a transfer student
+### Tencent Uni-Rec Challenge (TAAC 2026)
 
----
+I contributed to algorithm and architecture design for a model that combines user behavior sequences with feature interactions for large-scale ad recommendation. [KDD Cup challenge](https://algo.qq.com/)
 
-## Education
+## Notes
 
-- **M.S. in Computational Science and Engineering**  
-  [Georgia Institute of Technology](https://www.gatech.edu/)  
-  *Aug 2026 – Present*
+### Deep Reinforcement Learning
 
-- **B.S. in Applied Mathematics and Statistics**  
-  [Stony Brook University](https://www.stonybrook.edu/)  
-  *Aug 2024 – May 2026*
-
-- **B.S. in Applied Statistics**  
-  [Anhui University](https://www.ahu.edu.cn/)  
-  *Sep 2022 – Jul 2024*
-
-
----
+Study notes with derivations and worked examples, covering policy gradients, model-based RL, and offline and inverse RL. [Read the notes](https://github.com/YichiXiaoju/Deep-RL-Survey)
 
 ## Publications
 
-**RL-Guider: Leveraging Historical Decisions and Feedback for Drug Editing with Large Language Models**  
-Xufeng Liu, Yixuan Ding, Jingxiang Qu, **Yichi Zhang**, Wenhan Gao, Yi Liu  
-*Findings of ACL 2025*, Vienna, Austria.  
-[[Paper]](https://aclanthology.org/2025.findings-acl.680/) [[Code]](https://github.com/xufliu/RL-Guider)
+{% include publication-list.html %}
