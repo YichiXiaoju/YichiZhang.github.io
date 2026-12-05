@@ -40,22 +40,6 @@ Advisor: Prof. Yi Liu
 - **RL-Guider:** Reproduced baselines across 16 evaluation tasks and contributed data preprocessing, visualization, and performance-curve analysis to the Findings of ACL 2025 paper.
 - **MolLEO:** Extended the evaluation to Gemini 1.5 Pro and ChemDFM across 12 molecular optimization benchmarks. The LLM-guided approach outperformed Graph-GA on 9 of 12 tasks by Top-10 AUC.
 
-## Selected Projects
-
-### Large-Scale Ads Ranking · TAAC 2026
-
-*Mar – May 2026*
-
-- Designed a hybrid Transformer with gated cross-attention and target-aware sequence aggregation for CTR and pCVR ranking. Architecture and feature iterations raised validation AUC from 0.8146 to above 0.823.
-- Set up BF16 training for a 368M-parameter model, using Adagrad for sparse embeddings and AdamW for dense layers.
-
-### Generative Modeling Framework
-
-*Sep – Oct 2025*
-
-- Implemented DDPM, DDIM, Flow Matching, and Rectified Flow in PyTorch with shared training, sampling, and evaluation interfaces.
-- Ran controlled experiments on CIFAR-10 to compare sample fidelity, training stability, and sampling behavior. [Code](https://github.com/YichiXiaoju/Generative_Model_CIFAR-10)
-
 ## Publications
 
 {% include publication-list.html %}

@@ -28,7 +28,7 @@ redirect_from:
 
 ### Deep Reinforcement Learning
 
-Study notes with derivations and worked examples, covering policy gradients, model-based RL, and offline and inverse RL. [Read the notes](https://github.com/YichiXiaoju/Deep-RL-Survey)
+Study notes with derivations and worked examples, covering policy gradients, model-based RL, and offline and inverse RL. [Read the PDF]({{ '/files/deep-reinforcement-learning-notes.pdf' | relative_url }})
 
 ## Publications
 

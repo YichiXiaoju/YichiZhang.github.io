@@ -10,4 +10,6 @@ In a team course project, I studied how reward standardization and loss normaliz
 
 ## Tencent Uni-Rec Challenge (TAAC 2026)
 
-I contributed to algorithm and architecture design for a model that combines user behavior sequences with feature interactions for large-scale ad recommendation. [KDD Cup challenge](https://algo.qq.com/)
+I designed parts of a hybrid Transformer that combines user behavior sequences with feature interactions for CTR and pCVR ranking. Iterating on the architecture and input features improved validation AUC from 0.8146 to above 0.823.
+
+[Code (private repository)](https://github.com/YichiXiaoju/Tencent_AD_Competition) · [KDD Cup challenge](https://algo.qq.com/)

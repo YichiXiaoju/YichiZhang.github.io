@@ -1,9 +1,8 @@
 main:
   - title: "Projects"
     url: /projects/
-    hide_on_home: true
   - title: "Notes"
-    url: /#notes
+    url: /notes/
   - title: "Publications"
     url: /#publications
   - title: "CV"
