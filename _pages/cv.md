@@ -1,10 +1,12 @@
 ---
-layout: archive
+layout: profile
 title: "CV"
 permalink: /cv/
-author_profile: true
+author_profile: false
 redirect_from:
   - /resume
+  - /cv-json/
+  - /resume-json/
 ---
 
 ## Education
@@ -37,15 +39,6 @@ Advisor: Prof. Yi Liu
 
 - **RL-Guider:** Reproduced baselines across 16 evaluation tasks and contributed data preprocessing, visualization, and performance-curve analysis to the Findings of ACL 2025 paper.
 - **MolLEO:** Extended the evaluation to Gemini 1.5 Pro and ChemDFM across 12 molecular optimization benchmarks. The LLM-guided approach outperformed Graph-GA on 9 of 12 tasks by Top-10 AUC.
-
-## Engineering Experience
-
-### AI Agent Intern (Part-time)
-
-**Spacetime Tunnel Information Technology Co., Ltd.** · Jun – Aug 2025
-
-- Shipped multi-stage LLM workflows that turn product requirements into internal reports and marketing decks.
-- Built a pipeline for themed video production using LLM-based content filtering and synthesis with image and video generation APIs.
 
 ## Selected Projects
 

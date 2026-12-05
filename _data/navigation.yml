@@ -1,6 +1,6 @@
 main:
   - title: "Projects"
-    url: /#selected-projects
+    url: /projects/
   - title: "Notes"
     url: /#notes
   - title: "Publications"

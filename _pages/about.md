@@ -1,5 +1,5 @@
 ---
-layout: home
+layout: profile
 permalink: /
 author_profile: false
 excerpt: "Yichi Zhang, M.S. student at Georgia Tech. Interested in deep generative models and representation learning."
@@ -8,26 +8,21 @@ redirect_from:
   - /about.html
 ---
 
-# Yichi Zhang
+<header class="home-intro">
+  <img class="home-portrait" src="{{ site.author.avatar | prepend: '/images/' | relative_url }}" alt="Yichi Zhang" width="128" height="128" fetchpriority="high">
+  <div>
+    <h1>{{ site.name }}</h1>
 
-I’m an M.S. student in Computational Science and Engineering at Georgia Tech. My research interests are **deep generative models** and **representation learning**, with a particular interest in diffusion language models.
+    <p>I’m an M.S. student in Computational Science and Engineering at Georgia Tech. My research interests are <strong>deep generative models</strong> and <strong>representation learning</strong>, with a particular interest in diffusion language models.</p>
 
-<p class="home-links">
-  <a href="{{ '/cv/' | relative_url }}">CV</a>
-  <a href="https://github.com/{{ site.author.github }}">GitHub</a>
-  <a href="https://www.linkedin.com/in/{{ site.author.linkedin }}/">LinkedIn</a>
-  <a href="mailto:{{ site.author.email }}">Email</a>
-</p>
-
-## Selected Projects
-
-### GRPO Ablations
-
-In a team course project, I studied how reward standardization and loss normalization affect answer accuracy and response length when training OLMo 2 1B with GRPO on GSM8K. [Code](https://github.com/YichiXiaoju/cs8803-grpo-ablation) · [Results](https://github.com/YichiXiaoju/cs8803-grpo-ablation/tree/main/studies/ice_1b_ablation)
-
-### Tencent Uni-Rec Challenge (TAAC 2026)
-
-I contributed to algorithm and architecture design for a model that combines user behavior sequences with feature interactions for large-scale ad recommendation. [KDD Cup challenge](https://algo.qq.com/)
+    <p class="home-links">
+      <a href="{{ '/cv/' | relative_url }}">CV</a>
+      <a href="https://github.com/{{ site.author.github }}">GitHub</a>
+      <a href="https://www.linkedin.com/in/{{ site.author.linkedin }}/">LinkedIn</a>
+      <a href="mailto:{{ site.author.email }}">Email</a>
+    </p>
+  </div>
+</header>
 
 ## Notes
 
