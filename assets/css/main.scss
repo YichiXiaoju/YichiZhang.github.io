@@ -66,44 +66,72 @@
     font-size: 1rem;
   }
 
+  a {
+    color: inherit;
+    text-underline-offset: 0.18em;
+  }
+}
+
+#main.profile-page--home {
+  margin-top: clamp(1.75rem, 6vw, 4.25rem);
+
+  .home-identity h1 {
+    margin-bottom: 0.28em;
+    font-size: clamp(1.65rem, 7.5vw, 3.1rem);
+  }
+}
+
+.home-intro {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) clamp(5rem, 25vw, 6.5rem);
+  grid-template-areas:
+    "identity portrait"
+    "research research"
+    "links links";
+  gap: 1rem;
+  align-items: center;
+
+  @include breakpoint($small) {
+    grid-template-columns: minmax(0, 1fr) clamp(9rem, 23vw, 11rem);
+    grid-template-rows: auto auto 1fr;
+    grid-template-areas:
+      "identity portrait"
+      "research portrait"
+      "links portrait";
+    gap: 1rem clamp(1.75rem, 5vw, 3.2rem);
+    align-items: start;
+  }
+
+  p {
+    margin: 0;
+  }
+
+  .home-identity {
+    grid-area: identity;
+    line-height: 1.4;
+  }
+
+  .home-portrait {
+    grid-area: portrait;
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    object-position: 55% 76%;
+    border-radius: 0.4rem;
+  }
+
+  .home-research {
+    grid-area: research;
+    max-width: 53ch;
+  }
+
   .home-links {
+    grid-area: links;
     display: flex;
     flex-wrap: wrap;
     gap: 0.5rem 1.25rem;
     font: 0.85rem/1.5 $monospace;
-  }
-
-  .home-intro {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 1rem;
-    align-items: start;
-
-    @include breakpoint($small) {
-      grid-template-columns: minmax(0, 1fr) 8rem;
-
-      .home-portrait {
-        grid-column: 2;
-        grid-row: 1;
-      }
-
-      > div {
-        grid-column: 1;
-        grid-row: 1;
-      }
-    }
-  }
-
-  .home-portrait {
-    width: 7rem;
-    height: 7rem;
-    object-fit: cover;
-    object-position: 55% 76%;
-    border-radius: 0.5rem;
-  }
-
-  a {
-    color: inherit;
-    text-underline-offset: 0.18em;
   }
 }

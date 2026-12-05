@@ -9,19 +9,18 @@ redirect_from:
 ---
 
 <header class="home-intro">
-  <img class="home-portrait" src="{{ site.author.avatar | prepend: '/images/' | relative_url }}" alt="Yichi Zhang" width="128" height="128" fetchpriority="high">
-  <div>
+  <div class="home-identity">
     <h1>{{ site.name }}</h1>
-
-    <p>I’m an M.S. student in Computational Science and Engineering at Georgia Tech. My research interests are <strong>deep generative models</strong> and <strong>representation learning</strong>, with a particular interest in diffusion language models.</p>
-
-    <p class="home-links">
-      <a href="{{ '/cv/' | relative_url }}">CV</a>
-      <a href="https://github.com/{{ site.author.github }}">GitHub</a>
-      <a href="https://www.linkedin.com/in/{{ site.author.linkedin }}/">LinkedIn</a>
-      <a href="mailto:{{ site.author.email }}">Email</a>
-    </p>
+    <p>M.S. student in Computational Science and Engineering<br>Georgia Tech</p>
   </div>
+  <img class="home-portrait" src="{{ site.author.avatar | prepend: '/images/' | relative_url }}" alt="Portrait of Yichi Zhang" width="800" height="1280" fetchpriority="high">
+  <p class="home-research">My research interests are <strong>deep generative models</strong> and <strong>representation learning</strong>, with a particular interest in diffusion language models.</p>
+  <p class="home-links">
+    <a href="{{ '/cv/' | relative_url }}">CV</a>
+    <a href="https://github.com/{{ site.author.github }}">GitHub</a>
+    <a href="https://www.linkedin.com/in/{{ site.author.linkedin }}/">LinkedIn</a>
+    <a href="mailto:{{ site.author.email }}">Email</a>
+  </p>
 </header>
 
 ## Notes
