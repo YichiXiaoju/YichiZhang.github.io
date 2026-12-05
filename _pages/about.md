@@ -2,6 +2,7 @@
 layout: profile
 permalink: /
 author_profile: false
+stylesheet_version: portrait-layout
 excerpt: "Yichi Zhang, M.S. student at Georgia Tech. Interested in deep generative models and representation learning."
 redirect_from:
   - /about/
