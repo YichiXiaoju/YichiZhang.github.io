@@ -1,6 +1,7 @@
 main:
   - title: "Projects"
     url: /projects/
+    hide_on_home: true
   - title: "Notes"
     url: /#notes
   - title: "Publications"
